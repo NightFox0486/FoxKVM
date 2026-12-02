@@ -26,6 +26,10 @@ Windows와 macOS 간 다중 PC 키보드·마우스·클립보드·파일·사�
   - **시스템 설정 → 개인정보 보호 및 보안 → 손쉬운 사용**에서 `FoxKVM`을 허용해야 마우스·키보드 제어가 동작합니다.
   - 사운드 공유 사용 시 **화면 및 시스템 오디오 녹음** 권한을 허용하세요.
   - (선택) 다른 앱에서 macOS 가상 마이크/스피커 장치가 필요한 경우 압축 내 `mac_virtual_audio/install_driver.sh`를 실행해 `FoxKVMAudio.driver`를 설치할 수 있습니다.
+- **Ubuntu Linux (x64 / ARM64·라즈베리파이)**: `FoxKVM-Ubuntu-x64` 또는 `FoxKVM-Ubuntu-arm64` 다운로드 후 실행 권한 부여 및 실행
+  - `chmod +x FoxKVM-Ubuntu-arm64 && ./FoxKVM-Ubuntu-arm64` (x64 PC는 `FoxKVM-Ubuntu-x64`)
+  - **Xorg(X11) 세션**에서 동작합니다. (로그인 화면 우측 하단 톱니바퀴에서 `Ubuntu on Xorg` 선택)
+  - 클립보드 및 자체 가상 오디오(PipeWire/PulseAudio) 사용 시 필수 패키지 설치: `sudo apt install xclip pulseaudio-utils libportaudio2` (별도 유료/외부 드라이버 불필요)
 
 ## 기본 단축키 및 사용 포트
 
